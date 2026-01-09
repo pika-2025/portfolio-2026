@@ -1,0 +1,25 @@
+1. Customized for Data Science and AI Enthuasiast.
+2. Images from Cloudinary.
+3. Pages:
+    - Home
+    - About
+    - Education
+    - Experience
+    - Certifications
+    - Projects
+    - Skills
+    - Let's Talk (Contact)
+4. A chatbot for interaction using pinecone.
+5. Footer:
+    - Social Links
+    - Copyright
+    - Theme Switcher
+6. Header:
+    - Logo (PK)
+    - Navigation (Home, About, Education, Experience, Certifications, Projects, Skills)
+    - Curve transparent navbar
+7. Home Page:
+    - Relevant animation (Modern look)
+    - Role (Data Science and AI Enthuasiast)
+    - Name (Piyush Kant)
+    - Best three projects with animation
